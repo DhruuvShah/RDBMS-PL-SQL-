@@ -5,7 +5,7 @@ CREATE TABLE emp (
     emp_id     NUMBER(10) PRIMARY KEY,
     emp_name   VARCHAR2(100),
     emp_salary NUMBER(10, 2),
-    emp_dept   VARCHAR2(50)
+    emp_dept   VARCHAR2(50),
 );
 
 INSERT INTO EMP (emp_id, emp_name, emp_salary, emp_dept) VALUES (1, 'John', 50000, 'HR');
